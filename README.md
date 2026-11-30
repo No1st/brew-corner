@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ☕ Brew Corner
 
-## Getting Started
+เว็บไซต์ร้านกาแฟสมมติสำหรับฝึกพัฒนาเว็บแอปพลิเคชันด้วย Next.js และ Tailwind CSS โดยเน้นการออกแบบแบบ Component-based, Responsive Mobile-First และการใช้ Design Tokens
 
-First, run the development server:
+🔗 **Live Demo:** [https://brew-corner-weld.vercel.app/](https://brew-corner-weld.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ ฟีเจอร์หลัก (Features)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Responsive Design (Mobile-First):** ปรับการแสดงผลอัตโนมัติตามขนาดหน้าจอ (1 คอลัมน์บนมือถือ, 2 คอลัมน์บนแท็บเล็ต และ 3 คอลัมน์บนหน้าจอคอมพิวเตอร์)
+- **Design System & Theme Tokens:** กำหนดชุดสีประจำร้าน (`brand-50` ถึง `brand-900`) ผ่าน `@theme` ของ Tailwind CSS เพื่อให้คุมโทนสีและแก้ไขได้จากจุดเดียว
+- **Reusable Components:** แยกส่วนประกอบที่ใช้งานซ้ำ เช่น ปุ่มกด (`Button.js`) เพื่อลดความซ้ำซ้อนของโค้ด
+- **ส่วนประกอบครบถ้วน:** ประกอบด้วยแถบเมนูนำทาง (Navbar), ส่วนแนะนำร้าน (Hero), รายการเมนูเครื่องดื่ม 6 รายการ (Menu Section) และส่วนท้ายเว็บไซต์ (Footer)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Library:** [React](https://react.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Code Quality:** ESLint
+- **Deployment:** [Vercel](https://vercel.com/)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 โครงสร้างโปรเจกต์ (Project Structure)
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+brew-corner/
+├── src/
+│   ├── app/
+│   │   ├── globals.css      # ตั้งค่า CSS หลักและตัวแปรสี @theme
+│   │   ├── layout.js        # โครงสร้างหลักและ Metadata ของเว็บไซต์
+│   │   └── page.js          # หน้าแรกของเว็บไซต์ (Navbar, Hero, Menu, Footer)
+│   └── components/
+│       └── Button.js        # คอมโพเนนต์ปุ่มกดมาตรฐาน
+├── package.json
+└── README.md
