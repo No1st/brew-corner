@@ -15,6 +15,9 @@ export default function Home() {
       <Navbar shopName="Brew Corner" />
       <Hero title="Brew Corner" owner="ธนธรณ์ บานชื่น" />
       <MenuSection title="เมนูแนะนำ" items={menu} />
+      <p className="text-center py-4 text-stone-600">
+        เปิดบริการทุกวัน เวลา 08:00 - 18:00 น.
+      </p>
       <Footer owner="ธนธรณ์ บานชื่น" />
     </div>
   );
